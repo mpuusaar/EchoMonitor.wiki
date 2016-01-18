@@ -8,4 +8,4 @@
 
   1. Run the downloaded EchoMonitor installation file (_EchoMonitor\_x.x.x.air_) from your computer as an Administrator (or as an user with administrator privileges).
   1. Confirm the security exception for EchoMonitor (EchoMonitor application has been self-signed and thus the security certificate is not recognized by your computer).
-  1. Wait for the installation to finish. **Don't run EchoMonitor yet - you will need to configure it first**. See the [Configuration](Configuration.md) page for first-time configuration guidelines.
+  1. Wait for the installation to finish. **Don't run EchoMonitor yet - you will need to configure it first**. See the [Configuration] page for first-time configuration guidelines.
