@@ -109,8 +109,10 @@ This section will describe all the advanced configuration options available for 
 | `<debug>false</debug>` | If this option is marked _true_ EchoMonitor will show a small debugging window at the bottom of the EchoMonitor interface. |
 | `<defaultAdHocDescription>Ad Hoc Capture (%t, %r)</defaultAdHocDescription>` |  |
 | `<defaultAdHocDuration>900</defaultAdHocDuration>` |  |
+| `<defaultAdHocProfile></defaultAdHocProfile>` |  |
 | `<defaultLocale>en\_US</defaultLocale>` | This option sets the default locale for EchoMonitor that is used for the interface when the program starts up. |
 | `<defaultMonitoringDuration>900</defaultMonitoringDuration>` |  |
+| `<defaultMonitoringProfile></defaultMonitoringProfile>` |  |
 | `<enableAdHocCapture>false</enableAdHocCapture>` |  |
 | `<enableCaptureControl>true</enableCaptureControl>` | If this option is marked _true_ then the user of EchoMonitor can control the current capture by stopping, pausing, extending and resuming of paused captures. The default for this option is _true_. The option `<hideControlButtons>false</hideControlButtons>` _is directly connected to this option._ |
 | `<hideLiveStreamInfo>false</hideLiveStreamInfo>`|  |
