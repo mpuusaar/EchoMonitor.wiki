@@ -1,6 +1,6 @@
 EchoMonitor is a stand-alone Adobe AIR application for monitoring and controlling Echo360 lecture capture appliances.
 
-* Installation
-* Configuration
-* Shortcuts
-* Screenshots
+* (Installation)
+* (Configuration)
+* (Shortcuts)
+* (Screenshots)
