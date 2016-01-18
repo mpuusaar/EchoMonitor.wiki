@@ -32,7 +32,7 @@ Normally a new configuration file looks like this:
 This is the configuration file for EchoMonitor application.
 Please have a look at the EchoMonitor documentation on configuration
 to get help on editing this configuration file:
-https://code.google.com/p/echomonitor/wiki/Configuration
+https://github.com/mpuusaar/echomonitor/wiki/Configuration
 -->
 <configuration>
 	<appliances>
