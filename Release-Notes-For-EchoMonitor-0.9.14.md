@@ -1,5 +1,3 @@
-# Release Notes For EchoMonitor 0.9.14 #
-
 ## Introduction ##
 
 EchoMonitor 0.9.14 adds quite a few new features and fixes to the good old monitoring software.
