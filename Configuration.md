@@ -80,14 +80,14 @@ https://code.google.com/p/echomonitor/wiki/Configuration
 </configuration>
 ```
 
-You will need to edit the section between `&lt;appliances&gt;` and `&lt;/appliances&gt;` to add your own appliances information to the configuration:
+You will need to edit the section between `<appliances>` and `</appliances>` to add your own appliances information to the configuration:
 
 | Tag | Explanation |
 | --- | ----------- |
-| `&lt;name&gt;My Appliance 1&lt;/name&gt;` | change the text _My Appliance 1_ to describe the name of your own appliance. |
-| `&lt;address&gt;https://192.168.0.1:8443&lt;/address&gt;` | the address in here has to be the same web address that you would use to access this appliances ad-hoc interface in the browser. |
-| `&lt;username&gt;instructor&lt;/username&gt;` | make sure that the username in here is the same that is assigned to the rooms _Generic User Name_ in the EchoSystem Server. |
-| `&lt;password&gt;password&lt;/password&gt;` | make sure that the password in here is the same that is assigned to the rooms _Generic Password_ in the EchoSystem Server. |
+| `<name>My Appliance 1</name>` | change the text _My Appliance 1_ to describe the name of your own appliance. |
+| `<address>https://192.168.0.1:8443</address>` | the address in here has to be the same web address that you would use to access this appliances ad-hoc interface in the browser. |
+| `<username>instructor</username>` | make sure that the username in here is the same that is assigned to the rooms _Generic User Name_ in the EchoSystem Server. |
+| `<password>password</password>` | make sure that the password in here is the same that is assigned to the rooms _Generic Password_ in the EchoSystem Server. |
 
 ### Reconfiguring capture appliances ###
 
@@ -101,165 +101,22 @@ To achieve this set the Access Protocol option to "HTTP" under the capture appli
 
 This section will describe all the advanced configuration options available for EchoMonitor.
 
-|
-
-&lt;audioErrorLevel&gt;
-
-5000
-
-&lt;/audioErrorLevel&gt;
-
-| This sets the minimum input audio volume level that EchoMonitor will accept as normal. When the input audio volume drops below this value the EchoMonitor will initiate actions to soon inform the user about possible problems regarding audio input on the capture appliance. On Echo360 capture appliances the input audio levels are measured between 0 - 32000. |
-|:----------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|
-
-&lt;audioErrorLimit&gt;
-
-20
-
-&lt;/audioErrorLimit&gt;
-
-  |                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;audioWarningLimit&gt;
-
-10
-
-&lt;/audioWarningLimit&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;debug&gt;
-
-false
-
-&lt;/debug&gt;
-
-                   | If this option is marked _true_ EchoMonitor will show a small debugging window at the bottom of the EchoMonitor interface.                                                                                                                                                                                                                                           |
-|
-
-&lt;defaultAdHocDescription&gt;
-
-Ad Hoc Capture
-
-&lt;/defaultAdHocDescription&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;defaultAdHocDuration&gt;
-
-900
-
-&lt;/defaultAdHocDuration&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;defaultLocale&gt;
-
-en\_US
-
-&lt;/defaultLocale&gt;
-
-  | This option sets the default locale for EchoMonitor that is used for the interface when the program starts up.                                                                                                                                                                                                                                                       |
-|
-
-&lt;defaultMonitoringDuration&gt;
-
-900
-
-&lt;/defaultMonitoringDuration&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;enableAdHocCapture&gt;
-
-false
-
-&lt;/enableAdHocCapture&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;enableCaptureControl&gt;
-
-true
-
-&lt;/enableCaptureControl&gt;
-
-| If this option is marked _true_ then the user of EchoMonitor can control the current capture by stopping, pausing, extending and resuming of paused captures. The default for this option is _true_. The option 
-
-&lt;hideControlButtons&gt;
-
-false
-
-&lt;/hideControlButtons&gt;
-
-_is directly connected to this option._|
-|
-
-&lt;hideLiveStreamInfo&gt;
-
-false
-
-&lt;/hideLiveStreamInfo&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;hideSettingsButton&gt;
-
-false
-
-&lt;/hideSettingsButton&gt;
-
-| If this option is marked _true_ then the "Settings" button on the menu bar will be hidden. The default for this option is _false_.                                                                                                                                                                                                                                   |
-|
-
-&lt;hideSourceLabel&gt;
-
-false
-
-&lt;/hideSourceLabel&gt;
-
-| If this option is marked _true_ then the labels in EchoMonitor on capture sources are hidden. If the option is marked _false_ then the labels in EchoMonitor on capture sources are shown.                                                                                                                                                                           |
-|
-
-&lt;hideVUMeter&gt;
-
-false
-
-&lt;/hideVUMeter&gt;
-
-       | Should the VU Meter, that shows the audio input volume level graphically, be hidden (true) of shown (false) in EchoMonitor.                                                                                                                                                                                                                                          |
-|
-
-&lt;showFirstApplianceAutomatically&gt;
-
-true
-
-&lt;/showFirstApplianceAutomatically&gt;
-
-| If this option is marked _true_ EchoMonitor will connect automatically to the first capture appliance listed in the configuration right after EchoMonitor has started. Setting this option to _false_ means that the user has to select an appliance from the list of available appliances to initiate monitoring.                                                   |
-|
-
-&lt;showRoomSelection&gt;
-
-true
-
-&lt;/showRoomSelection&gt;
-
-|                                                                                                                                                                                                                                                                                                                                                                      |
-|
-
-&lt;startFullscreen&gt;
-
-true
-
-&lt;/startFullscreen&gt;
-
-| If this option is marked _true_ EchoMonitor will start in fullscreen mode. If this option is marked _false_ the EchoMonitor application will start in windowed mode. You can also switch between fullscreen and windowed mode while the EchoMonitor application is running.                                                                                          |
+| Tag (with default value) | Explanation |
+| ------------------------ | ----------- |
+| `<audioErrorLevel>5000</audioErrorLevel>` | This sets the minimum input audio volume level that EchoMonitor will accept as normal. When the input audio volume drops below this value the EchoMonitor will initiate actions to soon inform the user about possible problems regarding audio input on the capture appliance. On Echo360 capture appliances the input audio levels are measured between 0 - 32000. |
+| `<audioErrorLimit>20</audioErrorLimit>` |  |
+| `<audioWarningLimit>10</audioWarningLimit>` |  |
+| `<debug>false</debug>` | If this option is marked _true_ EchoMonitor will show a small debugging window at the bottom of the EchoMonitor interface. |
+| `<defaultAdHocDescription>Ad Hoc Capture (%t, %r)</defaultAdHocDescription>` |  |
+| `<defaultAdHocDuration>900</defaultAdHocDuration>` |  |
+| `<defaultLocale>en\_US</defaultLocale>` | This option sets the default locale for EchoMonitor that is used for the interface when the program starts up. |
+| `<defaultMonitoringDuration>900</defaultMonitoringDuration>` |  |
+| `<enableAdHocCapture>false</enableAdHocCapture>` |  |
+| `<enableCaptureControl>true</enableCaptureControl>` | If this option is marked _true_ then the user of EchoMonitor can control the current capture by stopping, pausing, extending and resuming of paused captures. The default for this option is _true_. The option `<hideControlButtons>false</hideControlButtons>` _is directly connected to this option._ |
+| `<hideLiveStreamInfo>false</hideLiveStreamInfo>`|  |
+| `<hideSettingsButton>false</hideSettingsButton>` | If this option is marked _true_ then the "Settings" button on the menu bar will be hidden. The default for this option is _false_. |
+| `<hideSourceLabel>false</hideSourceLabel>` | If this option is marked _true_ then the labels in EchoMonitor on capture sources are hidden. If the option is marked _false_ then the labels in EchoMonitor on capture sources are shown. |
+| `<hideVUMeter>false</hideVUMeter>` | Should the VU Meter, that shows the audio input volume level graphically, be hidden (true) of shown (false) in EchoMonitor. |
+| `<showFirstApplianceAutomatically>true</showFirstApplianceAutomatically>` | If this option is marked _true_ EchoMonitor will connect automatically to the first capture appliance listed in the configuration right after EchoMonitor has started. Setting this option to _false_ means that the user has to select an appliance from the list of available appliances to initiate monitoring. |
+| `<showRoomSelection>true</showRoomSelection>` |  |
+| `<startFullscreen>true</startFullscreen>` | If this option is marked _true_ EchoMonitor will start in fullscreen mode. If this option is marked _false_ the EchoMonitor application will start in windowed mode. You can also switch between fullscreen and windowed mode while the EchoMonitor application is running. |
